@@ -15,17 +15,17 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kishothkumaresvaran/)
 [![Company](https://img.shields.io/badge/LinkedIn-Company_Page-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/virtualdeskstudios)
 
-</div>
-
 ---
 
 ## 👤 About
 
 I am the Managing Director of **VirtualDeskStudios**, where I lead the delivery of business systems and websites for small businesses.
 
-My role is to define project scope, coordinate delivery across design and development, and personally review every project before handover. My focus areas are **billing, payroll, staff attendance and e-commerce**: the day-to-day systems a business needs to run efficiently.
+My role is to define project scope, coordinate delivery across design and development, and personally review every project before handover.<br>
+My focus areas are **billing, payroll, staff attendance and e-commerce**: the day-to-day systems a business needs to run efficiently.
 
-Alongside the studio, I work in **Customer Service & Technical Support at ENK Technologies Private Limited**, which keeps my work grounded in real customer needs.
+Alongside the studio, I work in **Customer Service & Technical Support at ENK Technologies Private Limited**,<br>
+which keeps my work grounded in real customer needs.
 
 🌐 **Personal portfolio:** [kishothkumare.virtualdeskstudios.com](https://kishothkumare.virtualdeskstudios.com/)
 
@@ -34,7 +34,7 @@ Alongside the studio, I work in **Customer Service & Technical Support at ENK Te
 ## 🏢 What VirtualDeskStudios Delivers
 
 | Service | What we build |
-|---|---|
+|:---:|:---:|
 | **⚙️ Automation & Business Systems** | Billing, payroll, attendance and spreadsheet automation |
 | **💻 Website Design & Development** | Business websites, online stores and custom web apps |
 | **🎨 Creative & Design** | Brand identity, graphic design and video production |
@@ -44,10 +44,9 @@ Alongside the studio, I work in **Customer Service & Technical Support at ENK Te
 
 ## 🔄 How We Work
 
-1. **Define** – agree the scope, goals and timeline up front
-2. **Deliver** – coordinate design and development to plan
-3. **Review** – quality-check the work before it reaches you
-4. **Hand over** – a finished, working solution you can rely on
+| 1 · Define | 2 · Deliver | 3 · Review | 4 · Hand over |
+|:---:|:---:|:---:|:---:|
+| Agree the scope, goals and timeline up front | Coordinate design and development to plan | Quality-check the work before it reaches you | A finished, working solution you can rely on |
 
 ---
 
@@ -56,7 +55,7 @@ Alongside the studio, I work in **Customer Service & Technical Support at ENK Te
 Selected projects delivered by VirtualDeskStudios. [View all case studies →](https://virtualdeskstudios.com/projects)
 
 | Project | Type | What was delivered |
-|---|---|---|
+|:---:|:---:|:---:|
 | [**Allirani Traders CRM**](https://virtualdeskstudios.com/projects#allirani-traders-crm) | Business management system | Shop and wholesale management app, installable on phones and computers, in Tamil and English |
 | [**Staff Clock-In / Clock-Out System**](https://virtualdeskstudios.com/projects#attendance-system) | Data & automation | QR-based attendance with automatic working hours, overtime and monthly reports |
 | [**Allirani Traders**](https://virtualdeskstudios.com/projects#allirani-traders) | Data & automation | Customer registration, transaction tracking and recharge records on Google Sheets |
@@ -74,7 +73,7 @@ Selected projects delivered by VirtualDeskStudios. [View all case studies →](h
 Try the systems before you commit. Each demo uses sample data.
 
 | Demo | Description |
-|---|---|
+|:---:|:---:|
 | [**VDS ERP System**](https://demo.virtualdeskstudios.com/erp) | Billing, stock, customers, routes and reports in one browser workspace |
 | [**Hotel Website**](https://demo.virtualdeskstudios.com/hotel) | Rooms, dining, events and booking requests in English, Tamil and Sinhala |
 | [**RideFit Bike Parts Shop**](https://demo.virtualdeskstudios.com/bike) | Pick your bike, order the parts that fit it or book a service |
@@ -87,10 +86,8 @@ Try the systems before you commit. Each demo uses sample data.
 
 ## 🤝 Let's Work Together
 
-Looking for a website, a billing or payroll system, or a digital solution for your business?
+Looking for a website, a billing or payroll system, or a digital solution for your business?<br>
 Start a conversation at **[virtualdeskstudios.com](https://virtualdeskstudios.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/kishothkumaresvaran/)**.
-
-<div align="center">
 
 [Website](https://virtualdeskstudios.com) · [Portfolio](https://kishothkumare.virtualdeskstudios.com/) · [LinkedIn](https://www.linkedin.com/in/kishothkumaresvaran/) · [Instagram](https://www.instagram.com/esvarankishoth/) · [Facebook](https://www.facebook.com/Esvarankishoth) · [TikTok](https://www.tiktok.com/@mr_kishoth) · [X](https://x.com/Kisho6804)
 
