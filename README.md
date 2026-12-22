@@ -51,12 +51,37 @@ Alongside the studio, I work in **Customer Service & Technical Support at ENK Te
 
 ---
 
+## 📂 Delivered Work
+
+Selected projects delivered by VirtualDeskStudios. [View all case studies →](https://virtualdeskstudios.com/projects)
+
+| Project | Type | What was delivered |
+|---|---|---|
+| [**Allirani Traders CRM**](https://virtualdeskstudios.com/projects#allirani-traders-crm) | Business management system | Shop and wholesale management app, installable on phones and computers, in Tamil and English |
+| [**Staff Clock-In / Clock-Out System**](https://virtualdeskstudios.com/projects#attendance-system) | Data & automation | QR-based attendance with automatic working hours, overtime and monthly reports |
+| [**Allirani Traders**](https://virtualdeskstudios.com/projects#allirani-traders) | Data & automation | Customer registration, transaction tracking and recharge records on Google Sheets |
+| [**Address Lookup & Data Management**](https://virtualdeskstudios.com/projects#address-lookup-system) | Data & automation | ZIP, state and city lookup over a 5,000+ record dataset in Google Sheets |
+| [**Galaxy Toy Store**](https://virtualdeskstudios.com/projects#galaxy-toy-store) | E-commerce website | Product catalogue with a simple WhatsApp ordering flow |
+| **NOVIRA Lifestyle & Trends** | E-commerce platform | Fashion storefront with cart, checkout and an admin order dashboard |
+| **Thaaykkizhavi** and **Allirani Traders Recharges** | Branding & design | Brand emblem, promotional banners and marketing visuals |
+
+⭐ Read what clients say: [virtualdeskstudios.com/feedback](https://virtualdeskstudios.com/feedback)
+
+---
+
 ## 🚀 Live Demos
+
+Try the systems before you commit. Each demo uses sample data.
 
 | Demo | Description |
 |---|---|
+| [**VDS ERP System**](https://demo.virtualdeskstudios.com/erp) | Billing, stock, customers, routes and reports in one browser workspace |
+| [**Hotel Website**](https://demo.virtualdeskstudios.com/hotel) | Rooms, dining, events and booking requests in English, Tamil and Sinhala |
+| [**RideFit Bike Parts Shop**](https://demo.virtualdeskstudios.com/bike) | Pick your bike, order the parts that fit it or book a service |
 | [**Invoice & Quotation Generator**](https://virtualdeskstudios.com/demos/invoice-generator) | Create professional invoices and quotations with PDF export |
 | [**Salary Management & Payslip System**](https://virtualdeskstudios.com/demos/salary-payslip) | Calculate payroll and preview payslips |
+
+[More demos →](https://virtualdeskstudios.com/demos)
 
 ---
 
